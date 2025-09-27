@@ -1,0 +1,41 @@
+scalarNames: ["TEMPERATURE", "rho", "Cp", "PREMIX_YCDOT",
+              "massfraction-co2", "massfraction-o2"]
+modelpkl: "E:/zhanggh/科研/04-FGM/00_Code_Data/02_models_tables/FlameD_chnA_SM1/RF/RF_FlameD_chnA_SM1.pkl"
+hullpkl:  "E:/zhanggh/科研/04-FGM/00_Code_Data/02_models_tables/FlameD_chnA_SM1/hull4D.pkl"
+betaPDFname: "E:/zhanggh/fluent/FlameD/flameD_defaultPV_nonpremixed.pdf"
+condPDFname: "E:/zhanggh/科研/04-FGM/00_Code_Data/02_models_tables/FlameD_chnA_SM1/RF/flameD_defaultPV_nonpremixed_py_cond.pdf"
+mixPDFname: "E:/zhanggh/科研/04-FGM/00_Code_Data/02_models_tables/FlameD_chnA_SM1/RF/flameD_defaultPV_nonpremixed_mix2_1.pdf"
+
+# doubleBetaIntegral
+#scalarNames: ["TEMPERATURE", "rho", "Cp", "PREMIX_YCDOT",
+#              "massfraction-co2", "massfraction-o2"]
+#PDFname: "E:/zhanggh/fluent/chnA/chnA_defaultPV_nonpremixed_py.pdf"
+
+# condBetaIntegral
+#scalarNames: ["TEMPERATURE", "rho", "Cp", "PREMIX_YCDOT",
+#              "massfraction-co2", "massfraction-o2"]
+#modelpkl: "../00_Input/RF.pkl"
+#PDFname: "../00_Input/flameDFGM_py_cond.pdf"
+
+# mixBetaIntegral
+#scalarNames: ["TEMPERATURE", "rho", "Cp", "PREMIX_YCDOT",
+#              "massfraction-co2", "massfraction-o2"]
+#modelpkl: "../00_Input/RF.pkl"
+#hullpkl:  "../00_Input/hull4D.pkl"
+#betaPDFname: "../00_Input/flameDFGM.pdf"
+#condPDFname: "../00_Input/flameDFGM_py_cond.pdf"
+#mixPDFname: "../00_Input/flameDFGM_mix2_3.pdf"
+
+# 使用condBeta时，需要提供RF信息，Mix方法还要加上Hull
+#pklName_Cmean: "E:/zhanggh/科研/04-FGM/00_Code_Data/不同数据集的随机森林/chnA/conditonCmean.pkl"
+#pklName_Cvar: "E:/zhanggh/科研/04-FGM/00_Code_Data/不同数据集的随机森林/chnA/conditonCvar.pkl"
+#pklName_Hull: "E:/zhanggh/科研/04-FGM/00_Code_Data/不同数据集的随机森林/chnA/RFrange_hull4D.pkl"
+
+#pklName_Cmean: "E:/zhanggh/科研/04-FGM/00_Code_Data/不同数据集的随机森林/Sydney_SM1/conditonCmean.pkl"
+#pklName_Cvar: "E:/zhanggh/科研/04-FGM/00_Code_Data/不同数据集的随机森林/Sydney_SM1/conditonCvar.pkl"
+#pklName_Hull: "E:/zhanggh/科研/04-FGM/00_Code_Data/不同数据集的随机森林/Sydney_SM1/RFrange_hull4D.pkl"
+
+#pklName_Cmean: "E:/zhanggh/科研/04-FGM/00_Code_Data/不同数据集的随机森林/Mix_chnA_SM1/conditonCmean.pkl"
+#pklName_Cvar: "E:/zhanggh/科研/04-FGM/00_Code_Data/不同数据集的随机森林/Mix_chnA_SM1/conditonCvar.pkl"
+#pklName_Hull: "E:/zhanggh/科研/04-FGM/00_Code_Data/不同数据集的随机森林/Mix_chnA_SM1/RFrange_hull4D.pkl"
+
